@@ -13,7 +13,8 @@ Gebaut ist alles **ohne Xcode**, nur mit den Command Line Tools von Apple.
 ![Widget extragroß](docs/bilder/widget-extragross-dunkel.png)
 
 > **Wichtig vorab:** Die App zeigt keine eigenen Messungen. Sie liest die Daten eines **Lagebild-Dienstes** im eigenen Netz
-> (fünf einfache JSON-Abfragen, siehe [Datenformat](#datenformat)). Der Lagebild-Dienst selbst ist nicht Teil dieses Repositories.
+> (fünf einfache JSON-Abfragen, siehe [Datenformat](#datenformat)). Den Lagebild-Dienst samt Dashboard gibt es im Schwester-Repository
+> [**cybersec-lagebild**](https://github.com/ConsultPro-IT/cybersec-lagebild); er ist nicht Teil dieses Repositories.
 > Alle Bilder hier stammen aus **erfundenen Beispieldaten** ([`tools/beispieldaten.py`](tools/beispieldaten.py)).
 
 ## Das Fenster
@@ -93,7 +94,7 @@ stehen in [`App/Fenster/Daten.swift`](App/Fenster/Daten.swift) und [`Sources/Mod
 | `/api/fluss` | Schwachstellen (Meldungen) | `gesehen`, `fremd`, `passend`, `offen`, `geraete[]`, `ereignisse[]` |
 
 Stufen heißen `ok`, `hint`, `warn`, `crit`. Die Angriffsart der Punkte ist ein Index: `ssh` 0, `web` 1, `sip` 2, `mail` 3, `bots` 4, `andere` 5.
-Das Lagebild selbst (Webseite und Dashboard) folgt später in einem eigenen Repository.
+Das Lagebild selbst (Webseite, Kern und Dashboard) liegt im Repository [cybersec-lagebild](https://github.com/ConsultPro-IT/cybersec-lagebild).
 
 ## Ohne Netz ausprobieren
 
