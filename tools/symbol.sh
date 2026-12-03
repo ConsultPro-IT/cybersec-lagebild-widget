@@ -1,0 +1,18 @@
+#!/bin/zsh
+# Erzeugt App/AppIcon.icns aus der Weltkarte (Vorschau/Symbol.swift). Aufruf: tools/symbol.sh
+set -e
+cd "$(dirname "$0")/.."
+mkdir -p build App
+swiftc -swift-version 5 -target arm64-apple-macos14.0 -parse-as-library -O \
+  Sources/Model.swift Sources/Palette.swift Sources/LandPunkte.swift Sources/Ansichten.swift \
+  Vorschau/Symbol.swift -o build/symbol
+./build/symbol build/AppIcon-1024.png
+
+SET=build/AppIcon.iconset
+rm -rf $SET && mkdir -p $SET
+for gr in 16 32 128 256 512; do
+  sips -z $gr $gr build/AppIcon-1024.png --out $SET/icon_${gr}x${gr}.png >/dev/null
+  sips -z $((gr*2)) $((gr*2)) build/AppIcon-1024.png --out $SET/icon_${gr}x${gr}@2x.png >/dev/null
+done
+iconutil -c icns $SET -o App/AppIcon.icns
+echo "Icon: App/AppIcon.icns"

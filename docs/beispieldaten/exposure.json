@@ -1,0 +1,339 @@
+{
+ "stand_soll": "2026-11-15",
+ "geprueft": 1796325063.4095721,
+ "alter_s": 1800,
+ "intervall_s": 1800,
+ "fehler": [],
+ "summe": {
+  "geschuetzt": 6,
+  "bewusst_offen": 3,
+  "unklar": 4,
+  "ungeprueft": 6,
+  "fehlt": 1,
+  "abweichungen": 1,
+  "ohne_anmeldung": 1,
+  "einrichtung_offen": 0,
+  "bekannte_abweichungen": 0,
+  "unerwartet": 0
+ },
+ "geraete": [
+  {
+   "ip": "192.168.10.20",
+   "name": "NAS",
+   "dienste": [
+    {
+     "port": 22,
+     "name": "SSH",
+     "soll": "schluessel",
+     "soll_text": "nur Schlüssel",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "Anmeldeverfahren des SSH-Servers wird nicht geprüft",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    },
+    {
+     "port": 80,
+     "name": "Verwaltungsoberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "unklar",
+     "status": "unklar",
+     "beleg": "GET / 307, Umleitung auf /desktop/",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 443,
+     "name": "Verwaltungsoberfläche (TLS)",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "GET / 302, Umleitung auf /login",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 3000,
+     "name": "Dashboard",
+     "soll": "offen",
+     "soll_text": "bewusst offen",
+     "ist": "offen",
+     "status": "ok",
+     "beleg": "HTTP 200 ohne Hinweis auf eine Anmeldung",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 8080,
+     "name": "Dateimanager",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "GET / 302, Umleitung auf /login",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 8123,
+     "name": "Smart-Home-Zentrale",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "HTTP 401",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 8096,
+     "name": "Mediathek",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "nicht_erreichbar",
+     "status": "fehlt",
+     "beleg": "Verbindung abgelehnt",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 9090,
+     "name": "Metriken",
+     "soll": "offen",
+     "soll_text": "bewusst offen",
+     "ist": "offen",
+     "status": "ok",
+     "beleg": "HTTP 200 ohne Hinweis auf eine Anmeldung",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 5900,
+     "name": "Fernzugriff",
+     "soll": "aus",
+     "soll_text": "abgeschaltet",
+     "ist": "zu",
+     "status": "ok",
+     "beleg": "Port geschlossen",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.21",
+   "name": "Server",
+   "dienste": [
+    {
+     "port": 22,
+     "name": "SSH",
+     "soll": "schluessel",
+     "soll_text": "nur Schlüssel",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "Anmeldeverfahren des SSH-Servers wird nicht geprüft",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    },
+    {
+     "port": 3000,
+     "name": "Weboberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "unklar",
+     "status": "unklar",
+     "beleg": "HTTP 200, Seite lädt; ob der Browser eine Anmeldung zeigt, lässt sich so nicht prüfen",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 8000,
+     "name": "Schnittstelle",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "HTTP 401",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 8088,
+     "name": "Test-Oberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "offen",
+     "status": "abweichung",
+     "beleg": "HTTP 200 ohne Hinweis auf eine Anmeldung",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 9100,
+     "name": "Messdienst",
+     "soll": "offen",
+     "soll_text": "bewusst offen",
+     "ist": "offen",
+     "status": "ok",
+     "beleg": "HTTP 200 ohne Hinweis auf eine Anmeldung",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.1",
+   "name": "Router",
+   "dienste": [
+    {
+     "port": 53,
+     "name": "DNS",
+     "soll": "dienst",
+     "soll_text": "bekannter Dienst",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "keine Anmeldeprüfung möglich",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    },
+    {
+     "port": 80,
+     "name": "Router-Oberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "unklar",
+     "status": "unklar",
+     "beleg": "HTTP 200, Seite lädt; ob der Browser eine Anmeldung zeigt, lässt sich so nicht prüfen",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 443,
+     "name": "Router-Oberfläche (TLS)",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "unklar",
+     "status": "unklar",
+     "beleg": "HTTP 200, Seite lädt; ob der Browser eine Anmeldung zeigt, lässt sich so nicht prüfen",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.2",
+   "name": "Switch",
+   "dienste": [
+    {
+     "port": 80,
+     "name": "Oberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "HTTP 401",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.3",
+   "name": "Access Point",
+   "dienste": [
+    {
+     "port": 443,
+     "name": "Oberfläche",
+     "soll": "anmeldung",
+     "soll_text": "Anmeldung nötig",
+     "ist": "anmeldung",
+     "status": "ok",
+     "beleg": "GET / 302, Umleitung auf /login",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    },
+    {
+     "port": 22,
+     "name": "SSH",
+     "soll": "aus",
+     "soll_text": "abgeschaltet",
+     "ist": "zu",
+     "status": "ok",
+     "beleg": "Port geschlossen",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": 1796325063.4095721
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.22",
+   "name": "Datenbank-Server",
+   "dienste": [
+    {
+     "port": 22,
+     "name": "SSH",
+     "soll": "schluessel",
+     "soll_text": "nur Schlüssel",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "Anmeldeverfahren des SSH-Servers wird nicht geprüft",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    },
+    {
+     "port": 1433,
+     "name": "Datenbank",
+     "soll": "dienst",
+     "soll_text": "bekannter Dienst",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "keine Anmeldeprüfung möglich",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    }
+   ]
+  },
+  {
+   "ip": "192.168.10.23",
+   "name": "Mini-PC",
+   "dienste": [
+    {
+     "port": 22,
+     "name": "SSH",
+     "soll": "schluessel",
+     "soll_text": "nur Schlüssel",
+     "ist": "ungeprueft",
+     "status": "ungeprueft",
+     "beleg": "Anmeldeverfahren des SSH-Servers wird nicht geprüft",
+     "grund": "",
+     "bekannt": "",
+     "geprueft": null
+    }
+   ]
+  }
+ ]
+}

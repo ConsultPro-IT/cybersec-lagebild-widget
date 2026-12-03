@@ -1,0 +1,218 @@
+{
+ "aus": false,
+ "stand": 1796323263.4095721,
+ "von": "2026-10-29",
+ "bis": "2026-12-03",
+ "komponenten": 24,
+ "gesehen": 96,
+ "fremd": 41,
+ "passend": 55,
+ "offen": 6,
+ "geraete": [
+  {
+   "id": "nas",
+   "name": "NAS",
+   "komp": 12,
+   "namen": [
+    [
+     "Webserver",
+     "1.22.1"
+    ],
+    [
+     "Dateimanager",
+     "26.1"
+    ]
+   ]
+  },
+  {
+   "id": "server",
+   "name": "Server",
+   "komp": 6,
+   "namen": [
+    [
+     "Sprachmodell-Server",
+     "1.4.2"
+    ]
+   ]
+  },
+  {
+   "id": "dbserver",
+   "name": "Datenbank-Server",
+   "komp": 3,
+   "namen": [
+    [
+     "Datenbank",
+     "11.4.2"
+    ]
+   ]
+  },
+  {
+   "id": "gateway",
+   "name": "Gateway",
+   "komp": 2,
+   "namen": [
+    [
+     "Fernzugriff",
+     "1.9"
+    ]
+   ]
+  },
+  {
+   "id": "netz",
+   "name": "Netzgeräte",
+   "komp": 1,
+   "namen": [
+    [
+     "Druckserver",
+     "3.0"
+    ]
+   ]
+  }
+ ],
+ "ereignisse": [
+  {
+   "art": "buendel",
+   "quelle": "kev",
+   "titel": "9 weitere Einträge",
+   "zeit": "30.10.–07.11.",
+   "zahl": 9,
+   "ziele": [],
+   "urteil": "grau",
+   "bewertet": false,
+   "text": "Keiner davon betrifft Software in deinem Netz."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "kev",
+   "titel": "Beispiel GmbH · Webserver",
+   "zeit": "07.11.",
+   "kennung": "CVE-2099-30001 (CISA KEV)",
+   "zahl": 1,
+   "ziele": [
+    "nas"
+   ],
+   "urteil": "crit",
+   "bewertet": true,
+   "text": "Nicht betroffen! Von dir bewertet."
+  },
+  {
+   "art": "buendel",
+   "quelle": "kev",
+   "titel": "11 weitere Einträge",
+   "zeit": "07.11.–14.11.",
+   "zahl": 11,
+   "ziele": [],
+   "urteil": "grau",
+   "bewertet": false,
+   "text": "Keiner davon betrifft Software in deinem Netz."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "kev",
+   "titel": "Beispiel Software · Sprachmodell-Server",
+   "zeit": "14.11.",
+   "kennung": "CVE-2099-30002 (CISA KEV)",
+   "zahl": 1,
+   "ziele": [
+    "server"
+   ],
+   "urteil": "ok",
+   "bewertet": false,
+   "text": "Bei dir läuft Sprachmodell-Server 1.4.2; der Wächter findet dafür keine offene ausgenutzte Lücke."
+  },
+  {
+   "art": "buendel",
+   "quelle": "kev",
+   "titel": "21 weitere Einträge",
+   "zeit": "14.11.–21.11.",
+   "zahl": 21,
+   "ziele": [],
+   "urteil": "grau",
+   "bewertet": false,
+   "text": "Keiner davon betrifft Software in deinem Netz."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "kev",
+   "titel": "Beispiel Foundation · Kernel",
+   "zeit": "27.11.",
+   "kennung": "CVE-2099-10001 (CISA KEV)",
+   "zahl": 1,
+   "ziele": [
+    "nas"
+   ],
+   "urteil": "crit",
+   "bewertet": false,
+   "text": "Bei dir läuft Kernel 6.1.20; die Lücke ist dort noch offen (behoben ab 6.1.30)."
+  },
+  {
+   "art": "buendel",
+   "quelle": "kev",
+   "titel": "7 weitere Einträge",
+   "zeit": "28.11.–02.12.",
+   "zahl": 7,
+   "ziele": [],
+   "urteil": "grau",
+   "bewertet": false,
+   "text": "Keiner davon betrifft Software in deinem Netz."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "bsi",
+   "titel": "Webserver (BSI/CERT-Bund)",
+   "zeit": "30 Tage",
+   "kennung": "14 Meldungen",
+   "zahl": 14,
+   "ziele": [
+    "nas"
+   ],
+   "urteil": "hint",
+   "bewertet": false,
+   "text": "Betroffen: Webserver 1.22.1. Die Meldungen sind allgemein gehalten; geprüft wurde, welche der genannten CVE für die installierte Version noch offen sind."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "bsi",
+   "titel": "Datenbank (BSI/CERT-Bund)",
+   "zeit": "30 Tage",
+   "kennung": "4 Meldungen",
+   "zahl": 4,
+   "ziele": [
+    "dbserver"
+   ],
+   "urteil": "hint",
+   "bewertet": false,
+   "text": "Betroffen: Datenbank 11.4.2. Zwei der vier Meldungen betreffen die installierte Version."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "bsi",
+   "titel": "Druckserver (BSI/CERT-Bund)",
+   "zeit": "30 Tage",
+   "kennung": "7 Meldungen",
+   "zahl": 7,
+   "ziele": [
+    "netz"
+   ],
+   "urteil": "ok",
+   "bewertet": false,
+   "text": "Die Meldungen betreffen die installierten Versionen nicht."
+  },
+  {
+   "art": "einzeln",
+   "quelle": "bsi",
+   "titel": "Fernzugriff (BSI/CERT-Bund)",
+   "zeit": "30 Tage",
+   "kennung": "4 Meldungen",
+   "zahl": 4,
+   "ziele": [
+    "gateway",
+    "server",
+    "nas"
+   ],
+   "urteil": "hint",
+   "bewertet": false,
+   "text": "Der Dienst wird nur über Schlüssel angeboten. Von dir bewertet."
+  }
+ ]
+}

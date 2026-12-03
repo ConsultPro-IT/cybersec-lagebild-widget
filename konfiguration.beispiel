@@ -1,0 +1,16 @@
+# Persönliche Einstellungen für den Bau. Als Vorlage kopieren:
+#
+#   cp konfiguration.beispiel konfiguration.local
+#
+# und die Werte unten anpassen. konfiguration.local steht in .gitignore und gehört nicht ins Repository.
+# Die Datei wird von der Shell eingelesen (source): keine Leerzeichen um das Gleichheitszeichen.
+
+# Adresse des Lagebilds, ohne abschließenden Schrägstrich. Abgefragt werden
+# /api/view, /api/guard, /api/exposure, /api/fluss und /api/weltlage (siehe README).
+# Unverschlüsseltes http erlaubt macOS nur im lokalen Netz (IP-Adresse oder Name auf .local), sonst https verwenden.
+LAGEBILD_URL=http://lagebild.local:7073
+
+# Kennungs-Präfix der App in umgekehrter Domain-Schreibweise. Daraus entstehen
+# <Präfix>.lagebildwelt (App) und <Präfix>.lagebildwelt.widget (Widget-Erweiterung).
+# Wer den Präfix später ändert, muss das Widget auf dem Schreibtisch neu hinzufügen.
+KENNUNG_PRAEFIX=local.beispiel
