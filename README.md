@@ -16,6 +16,9 @@ Gebaut ist alles **ohne Xcode**, nur mit den Command Line Tools von Apple.
 > (fünf einfache JSON-Abfragen, siehe [Datenformat](#datenformat)). Den Lagebild-Dienst samt Dashboard gibt es im Schwester-Repository
 > [**cybersec-lagebild**](https://github.com/ConsultPro-IT/cybersec-lagebild); er ist nicht Teil dieses Repositories.
 > Alle Bilder hier stammen aus **erfundenen Beispieldaten** ([`tools/beispieldaten.py`](tools/beispieldaten.py)).
+>
+> Acht weitere Desktop-Widgets für den Mac (Kalender, Wetter, Lage-Ampel, Infrastruktur, Netz und Internet, KI-Werkstatt, Morgenbriefing) gibt es im Repository
+> [**cybersec-mywidgets**](https://github.com/ConsultPro-IT/cybersec-mywidgets).
 
 ## Das Fenster
 
